@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "14036977197",
+    "project_id": "mobilprojem-450e8",
+    "storage_bucket": "mobilprojem-450e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14036977197:android:94c937e791483cf8271aa4",
+        "android_client_info": {
+          "package_name": "com.example.flutter_to_do_list"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmv8ql-GDgl1C1shuwEqkA6YK3yfJv_pc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
